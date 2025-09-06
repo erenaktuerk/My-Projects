@@ -9,6 +9,7 @@ Collection and categorization of my projects
 **Data Engineering Projects**
 - [Banking Analytics Warehouse](#Banking-Analytics-Warehouse)
 - [Weather Crypto Pipeline GCP](#weather-crypto-pipeline-gcp)
+- [Data Pipelines Batch Streaming Warehouse](#data-pipelines-batch-streaming-warehouse)
 
 **Machine Learning Projects**
 
@@ -84,6 +85,32 @@ SecureML Audit Framework is a comprehensive AI security and governance toolkit d
 
  
 ## Data Engineering Projects
+### [Data Pipelines Batch Streaming Warehouse](https://github.com/erenaktuerk/data-pipelines-batch-streaming-warehouse)
+A professional, end-to-end data engineering project combining batch ETL pipelines and real-time streaming with Flink and Kafka. Designed to integrate multiple data sources into a centralized data warehouse, it provides clean, version-controlled transformations and enables advanced analytics. The setup is fully containerized and orchestrated via Airflow, showcasing modern engineering practices.
+
+**Model Type**: Batch + Streaming ETL / Data Warehouse / Analytical Data Modeling
+
+**Technologies Used**: Python, PyFlink, Kafka, Apache Airflow, MSSQL, Pandas, Docker, SQLAlchemy, Docker-Compose, PyODBC
+
+
+**Key Features**
+
+	•	Modular Batch ETL Pipelines: Extract, Transform, Load processes with reusable Python scripts and Airflow orchestration.
+ 
+	•	Real-Time Streaming Integration: Flink processes Kafka event streams and writes directly into the data warehouse or Delta Lake.
+ 
+	•	Clean Data Warehouse Models: Dimensional modeling with fact and dimension tables, OLAP-style queries, and ready-for-analytics structures.
+
+ **Project Highlights**
+ 
+	•	Full Orchestration & CI/CD Compatibility: Airflow DAGs manage batch pipelines; Docker ensures consistent development and testing environments.
+ 
+	•	Containerized, Multi-Tool Architecture: Seamless integration of batch, streaming, messaging, and storage components.
+ 
+	•	Comprehensive Documentation: Clear architecture diagrams, project overview, and SQL/modeling references for maintainability and onboarding.
+
+ **Status**: In Progress
+
 ### [Banking-Analytics-Warehouse](https://github.com/erenaktuerk/Banking-Analytics-Warehouse)
 A robust, scalable data warehouse project designed to streamline banking data analytics and compliance reporting. Leveraging modern data engineering tools, it enables efficient ETL orchestration, version-controlled transformations, and seamless integration with Snowflake. This project exemplifies best practices in modular data modeling and infrastructure-as-code for enterprise-grade analytics.
 
