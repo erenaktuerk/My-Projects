@@ -273,7 +273,7 @@ A deep learning-based image classification project leveraging a Convolutional Ne
  
 **Status**: Completed
 
-Raw Material Price Forecasting
+### [Raw Material Price Forecasting](https://github.com/erenaktuerk/raw-material-price-forecasting)
 
 A machine learning-based time series forecasting project designed to predict monthly product prices using historical pricing data and exogenous raw material prices. The project explores iterative and direct multi-horizon forecasting approaches, combining temporal feature engineering, model benchmarking, and walk-forward evaluation to support data-driven procurement and pricing decisions.
 
