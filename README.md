@@ -21,6 +21,7 @@ Collection and categorization of my projects
 **Supervised Learning**
 
 *Regression Projects*
+- [Raw Material Price Forecasting](#Raw-Material-Price-Forecasting) (Completed)
 - [AAPL Share Prediction](#AAPL-Share-Prediction) (Completed)
 - [Energy Predict](#Energy-Predict) (Completed)
 - [House Price Prediction](#House-Price-Prediction) (Completed)
@@ -271,6 +272,38 @@ A deep learning-based image classification project leveraging a Convolutional Ne
 	•	Scalable Architecture: Built with flexibility in mind, allowing easy integration of enhancements and future improvements.
  
 **Status**: Completed
+
+Raw Material Price Forecasting
+
+A machine learning-based time series forecasting project designed to predict monthly product prices using historical pricing data and exogenous raw material prices. The project explores iterative and direct multi-horizon forecasting approaches, combining temporal feature engineering, model benchmarking, and walk-forward evaluation to support data-driven procurement and pricing decisions.
+
+**Model Type**: Time Series Forecasting / Supervised Learning / Multi-Horizon Regression
+
+**Technologies Used**: Python, Excel-based Data Ingestion, Machine Learning, Time Series Analysis, Git
+
+**Key Features**
+
+	•	Exogenous Feature Integration: Combines historical product prices with external raw material price developments.
+ 
+	•	Multi-Horizon Forecasting: Explores iterative and direct forecasting strategies for predicting prices across multiple future periods.
+ 
+	•	Temporal Feature Engineering: Structures historical observations and external variables for time series modeling.
+ 
+	•	Walk-Forward Evaluation: Evaluates forecasting performance while preserving the chronological order of observations.
+ 
+	•	Model Benchmarking: Compares forecasting approaches against time series baseline models.
+
+**Project Highlights**
+
+	•	Real-World Business Application: Supports procurement planning, pricing strategies, and raw material cost analysis.
+ 
+	•	Modular ML Architecture: Separates data ingestion, preprocessing, feature engineering, modeling, and evaluation into reusable components.
+ 
+	•	Reproducible Pipeline Design: Provides a structured workflow for executing forecasting experiments and extending the modeling pipeline.
+ 
+	•	Data Validation: Incorporates data quality checks to improve the reliability of forecasting inputs.
+
+Status: In Progress
 
 ### [AAPL Share Prediction](https://github.com/erenaktuerk/aapl-share-prediction)  
 A machine learning-based regression model designed to predict Apple Inc. (AAPL) stock prices using historical market data and temporal features. The project focuses on feature engineering, data preprocessing, and hyperparameter optimization to enhance predictive accuracy. Both XGBoost and a TensorFlow-based MLP are evaluated to determine the best-performing model.
